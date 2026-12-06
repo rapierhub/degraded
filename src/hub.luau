@@ -1,7 +1,7 @@
 local Repo = "https://raw.githubusercontent.com/rapierhub/degraded/main/dist/"
 
 local Games = {
-    { name = "Degraded", file = "degraded.luau", places = { 107088339391423, 107103871057311 } },
+    { name = "Degraded", file = "degraded.luau", places = { 107088339391423, 107103871057311, 114365049404843 } },
     { name = "Voxel Wars", file = "voxelwars.luau", places = { 78884249003161 } },
     { name = "TTK", file = "ttk.luau", places = { 120189115846709 } },
     { name = "Grapple Sniper Arena", file = "grapplesniper.luau", places = { 75407502025821 } },
